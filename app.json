@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Dart Scores",
+    "slug": "dart-scores",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#FF6B00"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.yourname.dartscores"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FF6B00"
+      },
+      "package": "com.yourname.dartscores"
+    },
+    "plugins": [
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Allow Dart Scores to use the microphone for voice score input.",
+          "speechRecognitionPermission": "Allow Dart Scores to recognize your speech for score input."
+        }
+      ]
+    ]
+  }
+}

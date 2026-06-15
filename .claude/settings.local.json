@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx expo *)",
+      "Bash(Get-Content \"C:\\\\Users\\\\FLORIS~1.VAN\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\D--DartScores\\\\1951c7cb-ce3e-4f93-9949-0ca894f818bd\\\\tasks\\\\b083rjunq.output\" -Wait)",
+      "Bash(taskkill /F /IM node.exe)",
+      "PowerShell(taskkill *)",
+      "Bash(npm install *)",
+      "Bash(ipconfig)",
+      "Bash(netsh advfirewall *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8081)",
+      "Bash(curl -s \"http://localhost:8081/\")",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ]
+  }
+}
